@@ -1,165 +1,166 @@
 {
-  "updatedAt": "2026-12-21T21:27:10.361Z",
-  "editionDate": "Monday, Dec 21, 2026",
-  "modelUsed": "gemini-3.8-flash",
-  "activeWeek": 15,
-  "dailyHeadline": "CARLA EMERGES FROM WITNESS PROTECTION TO SHELLACK GRANTIS; ELORD POSTS HISTORIC 74-POINT DISASTER",
-  "dailySubhead": "As playoff round one rocks Kingston, Carla puts up 157.9 on PrayingGrantis while Shipoopiehole runs ELord11 out of town.",
+  "updatedAt": "2026-12-22T19:50:13.459Z",
+  "editionDate": "Tuesday, Dec 22, 2026",
+  "modelUsed": "gemini-3.5-flash-lite",
+  "activeWeek": 16,
+  "dailyHeadline": "CAAAM STILL LEADS THE PACK AS WEEK 16 HEATS UP, WHILE JEWSINPARIS AND TYZERO0 BATTLE FOR THE #2 SPOT",
+  "dailySubhead": "The Rhody Gridiron Desk breaks down the latest waiver moves, Week 15 final scores, and grades the most recent trade market madness from Kingston.",
   "tickerTape": [
-    "PLAYOFF UPSET: CarlaCote dismantles PrayingGrantis 157.90 to 117.50 behind a defense-swapping masterclass",
-    "POWDER PUFF PUNCH: ELord11 stumbles to a pitiful 74.62 points as Shipoopiehole coasts with 129.64",
-    "PARIS ROLLING: JewsInParis clobbers Unanswered 146.44 to 107.96 after spending $1 on Omar Cooper Jr.",
-    "CELLAR SHOCKER: CerealStroke wakes up to claim Baker Mayfield and clip owenriddell 115.62 to 102.06",
-    "BYE WEEK BLISS: Regular season champ Caaaam (13-1) and points leader Tylero0 (2090.32 PF) kick back on byes",
-    "WAIVER ROTATION: Caaaam drops Omar Cooper Jr. only for JewsInParis to burn $1 FAAB on him 48 hours later"
+    "BREAKING: Caaaam holds the #1 spot at 13-1 despite dropping a game and leaving 262.9 bench points on the board!",
+    "FINAL SCORE WEEK 15: CarlaCote sneaks out of witness protection to drop 157.9 points on PrayingGrantis (117.5).",
+    "WAIVER WIRE: JewsInParis spends 1 FAAB to grab Omar Cooper Jr. while cutting kicker Brandon Aubrey.",
+    "TRADE FLASHBACK: ELord11 and CarlaCote executed a quiet trade back in Week 10 with zero fanfare.",
+    "DOWN WENT THE GODFATHER: PrayingGrantis falls to 9-5 after a brutal Week 15 loss to CarlaCote's stealth roster.",
+    "CELLAR DWELLERS: CerealStroke grabs Baker Mayfield off waivers as they sit at 2-12 and stare at the dumpster fire."
   ],
   "roasts": [
     {
-      "category": "MATCHUP SPOTLIGHT",
-      "headline": "PrayingGrantis Gets Ambushed by CarlaCote’s 157.9-Point Playoff Bazooka",
-      "timestamp": "8:00 AM DAILY EDITION • Monday, Dec 21, 2026",
-      "body": "PrayingGrantis entered the postseason peacocking his 2,080 regular-season points and high-dollar roster construction, expecting an easy stroll past CarlaCote. Instead, Carla—who has spent a league-low $6 in FAAB all year and basically communicates via carrier pigeon from an undisclosed bunker—hung a blistering 157.90 on his head. Grantis stalled out at an embarrassing 117.50, watching his championship aspirations burn quicker than a cheap burger at the Rhody Ram retreat.\n\nDropping Kirk Cousins for Anthony Richardson and shuffling the Raiders defense for Houston did absolutely nothing to save Grantis from Carla’s wrath. With 299.24 bench points left behind over the season, PrayingGrantis once again proved that having an expensive stable of names doesn't mean you know who to put in the starting lineup when winter comes to South County."
-    },
-    {
       "category": "STANDINGS & PLAYOFF PICTURE",
-      "headline": "ELord11's 74.62-Point Belly Flop Hands Shipoopiehole an Accidental Masterpiece",
-      "timestamp": "8:00 AM DAILY EDITION • Monday, Dec 21, 2026",
-      "body": "If you looked up 'fantasy malpractice' in the Kingston Library archives, you would find ELord11's Week 15 box score. ELord put up an incomprehensible 74.62 points—a total so low it looked like a halftime score. After swapping Tucker Kraft for Tommy Tremble just days earlier, ELord completely flatlined, letting 3-11 Shipoopiehole look like the 1999 St. Louis Rams with a routine 129.64-point cruise.\n\nELord has completed more transactions than a Wall Street high-frequency trading firm, including giving away Trey McBride, Josh Jacobs, and Puka Nacua across frantic midnight panic sessions. All that obsessive wheeling and dealing culminated in a sub-75 playoff showing. Maybe it's time to log off Sleeper and attend an intervention at the Ryan Center."
+      "headline": "Caaaam Sitting Comfortably at 13-1 While Bleeding Bench Points All Over Keaney Gymnasium",
+      "timestamp": "8:00 AM DAILY EDITION • Tuesday, Dec 22, 2026",
+      "body": "Look, nobody likes a tyrant, especially one who blew 50 FAAB on a defense in Week 1 and spends their free time writing manifestos disguised as league newsletters. Caaaam is sitting pretty at a staggering 13-1 with 2,085.24 points, but let's check the receipts: 262.9 bench points left behind? That's more wasted talent than a Saturday night at slade's when the keg taps run dry at midnight. Still, the record speaks for itself, and until someone knocks off the Kingston commish, we're all just living in Caaaam's world—and reading his unsolicited newsletter drafts."
     },
     {
-      "category": "WAIVER WIRE AUTOPSY",
-      "headline": "The Great Omar Cooper Jr. Relay: Caaaam Tosses, JewsInParis Pays to Retrieve",
-      "timestamp": "8:00 AM DAILY EDITION • Monday, Dec 21, 2026",
-      "body": "Nobody treats the Sleeper waiver wire like a scratch ticket vending machine quite like Caaaam. With $100 of his budget long evaporated, Caaaam dropped Omar Cooper Jr. to stash Quentin Johnston and Jason Sanders, only for JewsInParis to swoop in with a precious $1 FAAB bid just two days later to claim the Jets wideout. Imagine burning FAAB in Week 15 on Caaaam's discarded scraps.\n\nYet JewsInParis is laughing all the way to the bank, cruising past Unanswered 146.44 to 107.96. Unanswered burned through all $100 of FAAB this year just to get throttled when it mattered most, while Paris stacks his fourth consecutive win and looks primed to challenge the bye-week titans."
+      "category": "MATCHUP SPOTLIGHT",
+      "headline": "CarlaCote Emerges From Witness Protection to House PrayingGrantis in Week 15",
+      "timestamp": "8:00 AM DAILY EDITION • Tuesday, Dec 22, 2026",
+      "body": "PrayingGrantis tried to build an Avengers-level superteam, but someone forgot to tell CarlaCote that you're supposed to lose when you're hiding from the federal marshals. Carla casually dropped 157.9 points on Grantis's head in Week 15, leaving the superteam architects crying in their Narragansett lagers. Grantis managed a respectable 117.5, but it didn't matter against Carla's rogue squad. If Carla keeps sneaking into wins like this, the FBI is going to have to set up a command post right outside the Ryan Center."
     },
     {
       "category": "BREAKING TRADE DESK",
-      "headline": "Owen's Fire Sale Haunt: How Week 12 Deals Shaped the December Carnage",
-      "timestamp": "8:00 AM DAILY EDITION • Monday, Dec 21, 2026",
-      "body": "Looking back at the trade deadline, owenriddell went on a wheeling spree that sent DeVonta Smith to JewsInParis for Jordan Love and Jordyn Tyson, followed by flipping Omarion Hampton to ELord11 for Rhamondre Stevenson and Mike Gesicki. Fast forward to Week 15, and JewsInParis is hanging 146 points in a playoff showcase while Owen just laid an absolute egg with 102.06 points against 2-12 CerealStroke.\n\nCerealStroke literally hasn't touched the waiver wire all autumn—hoarding $95 in unspent FAAB—before waking up from a three-month slumber to add Baker Mayfield and immediately snipe Owen 115.62 to 102.06. Losing to a dormant manager in Week 15 is the ultimate Kingston walk of shame."
+      "headline": "ELord11's Trade Addiction Reaches New Heights in Recent Dealings With Owenriddell and Tylero0",
+      "timestamp": "8:00 AM DAILY EDITION • Tuesday, Dec 22, 2026",
+      "body": "We need to stage an intervention for ELord11, who treats the Sleeper trade block like a compulsive shopping spree at the Kingston Walmart at 3 AM. From shipping away Drake London for Jordan Mason back in the day to constantly swapping tight ends and mid-tier running backs like Omarion Hampton and Mike Gesicki, ELord simply cannot stop clicking buttons. With a 4-10 record and nearly 2,000 points against, maybe it's time to lock your phone, put down the trade analyzer, and just accept your fate in the bottom half of the bracket."
+    },
+    {
+      "category": "WAIVER WIRE AUTOPSY",
+      "headline": "CerealStroke and JewsInParis Make Desperate Moves as the Regular Season Nears the Finish Line",
+      "timestamp": "8:00 AM DAILY EDITION • Tuesday, Dec 22, 2026",
+      "body": "At 2-12, CerealStroke finally remembered that waivers exist, swooping in to grab Baker Mayfield off the wire while dropping Audric Estime like a hot potato. Meanwhile, JewsInParis—still trying to live down the legendary Drake London for Jordan Mason fleecing—actually spent 1 whole dollar of FAAB to acquire Omar Cooper Jr. while ruthlessly cutting kicker Brandon Aubrey. Nothing screams 'late December desperation' quite like ditching your elite kicker for a waiver wire dart throw while staring down a 10-4 record."
     }
   ],
   "powerRankings": [
     {
       "rank": 1,
-      "manager": "Tylero0",
-      "tier": "KEANEY CONTENDER",
-      "trend": "UP",
-      "panicLevel": 10,
-      "blurb": "Leads the entire league with 2,090.32 points for and earned a stress-free Week 15 bye. He's quietly sitting on Trey McBride and Puka Nacua after orchestrating some of the most lopsided fleeces in Kingston history."
-    },
-    {
-      "rank": 2,
       "manager": "Caaaam",
       "tier": "KEANEY CONTENDER",
       "trend": "HOLD",
-      "panicLevel": 25,
-      "blurb": "A dominant 13-1 regular season gave him the week off, but that Week 14 loss to Owen proved he is mortal. He has $0 FAAB left and is burning transactions on kicker carousels to cope with the pressure."
+      "panicLevel": 10,
+      "blurb": "13-1 record with over 2,085 points. Absolutely dominant, even if they leave 262 bench points rotting on the pine while writing newsletters."
+    },
+    {
+      "rank": 2,
+      "manager": "Tylero0",
+      "tier": "KEANEY CONTENDER",
+      "trend": "UP",
+      "panicLevel": 20,
+      "blurb": "Sitting comfortably at 10-4 with a league-high 2,090.32 points. Just picked up Romeo Doubs to keep the machine rolling."
     },
     {
       "rank": 3,
       "manager": "JewsInParis",
       "tier": "KEANEY CONTENDER",
       "trend": "UP",
-      "panicLevel": 15,
-      "blurb": "Riding a 4-game win streak after putting a 146.44-point beatdown on Unanswered in Week 15. The Drake London-for-Jordan Mason ghost has officially been exorcised by DeVonta Smith and Dalton Kincaid."
+      "panicLevel": 25,
+      "blurb": "Also 10-4 and riding a 3-game win streak. Still recovering mentally from the infamous Drake London trade, but winning cures everything."
     },
     {
       "rank": 4,
-      "manager": "CarlaCote",
-      "tier": "FRINGE PLAYOFF THREAT",
-      "trend": "UP",
-      "panicLevel": 20,
-      "blurb": "The witness protection strategy peaked with a league-best 157.90-point explosion to knock out PrayingGrantis. With 1,921 points on the year and only $6 FAAB spent, Carla remains the ultimate low-effort sniper."
-    },
-    {
-      "rank": 5,
       "manager": "PrayingGrantis",
       "tier": "FRINGE PLAYOFF THREAT",
       "trend": "DOWN",
-      "panicLevel": 75,
-      "blurb": "Put up a gutless 117.50 when it mattered most, extending his bench points left behind to an absurd 299.24. All that superstar pedigree meant nothing when Carla ran over him like an outbound RIPTA bus."
+      "panicLevel": 45,
+      "blurb": "Dropped to 9-5 after getting blitzed by CarlaCote in Week 15. The superteam is leaking oil and needs a bounce-back fast."
+    },
+    {
+      "rank": 5,
+      "manager": "CarlaCote",
+      "tier": "KINGSTON MID-PACK",
+      "trend": "UP",
+      "panicLevel": 40,
+      "blurb": "Even at 7-7, Carla is operating out of witness protection and dropping 157-point bombs on top contenders. Never count them out."
     },
     {
       "rank": 6,
       "manager": "Unanswered",
       "tier": "KINGSTON MID-PACK",
-      "trend": "DOWN",
-      "panicLevel": 60,
-      "blurb": "Managed just 107.96 points in a blowout loss to Paris, rendering his $100 spent FAAB completely useless. Finishing 7-7 with 1,773 points, he never quite answered the bell against elite rosters."
+      "trend": "UP",
+      "panicLevel": 50,
+      "blurb": "Quietly climbed to 7-7 with a 2-game win streak. They are flying under the radar while everyone else screams about trades."
     },
     {
       "rank": 7,
-      "manager": "ELord11",
-      "tier": "DUMPSTER FIRE",
-      "trend": "DOWN",
-      "panicLevel": 95,
-      "blurb": "A horrific 74.62-point showing in Week 15 cements a chaotic 4-10 campaign defined by compulsive midnight trading. Swapping Tucker Kraft for Tommy Tremble just before kickoff was the poetic cherry on top."
+      "manager": "owenriddell",
+      "tier": "KINGSTON MID-PACK",
+      "trend": "UP",
+      "panicLevel": 65,
+      "blurb": "Won three straight to hit 5-9. Too little, too late for the playoffs, but they are playing spoiler down the stretch."
     },
     {
       "rank": 8,
-      "manager": "owenriddell",
-      "tier": "KINGSTON MID-PACK",
-      "trend": "DOWN",
-      "panicLevel": 70,
-      "blurb": "After snapping Caaaam's undefeated streak in Week 14, Owen promptly choked with 102.06 points against two-win CerealStroke. Trading away DeVonta Smith for Jordan Love is aging like milk left out on Upper College Road."
+      "manager": "ELord11",
+      "tier": "DUMPSTER FIRE",
+      "trend": "HOLD",
+      "panicLevel": 90,
+      "blurb": "4-10 and addicted to making pointless trades. The roster looks like a thrift store bargain bin at this point."
     },
     {
       "rank": 9,
       "manager": "Shipoopiehole",
       "tier": "DUMPSTER FIRE",
-      "trend": "UP",
-      "panicLevel": 80,
-      "blurb": "Scored 129.64 to embarrass ELord11, but having 2,059.10 points scored against him all year ensured his season was dead on arrival. Travis Kelce and Stefon Diggs arrived far too late to save the wreckage."
+      "trend": "DOWN",
+      "panicLevel": 95,
+      "blurb": "On a 3-game skid at 3-11 with a staggering 2,059 points against. The schedule gods have personally tortured this franchise."
     },
     {
       "rank": 10,
       "manager": "CerealStroke",
       "tier": "DUMPSTER FIRE",
       "trend": "HOLD",
-      "panicLevel": 99,
-      "blurb": "Finally picked up a player on Saturday—Baker Mayfield—and immediately notched win number two by upsetting Owen 115.62 to 102.06. Still sitting on 1,526 season points and $95 FAAB like a true fantasy goblin."
+      "panicLevel": 100,
+      "blurb": "2-12 record, ignored FAAB all year, and finally picked up Baker Mayfield. Absolute bottom-feeders of Kingston."
     }
   ],
   "tradeGrades": [
-    {
-      "week": 10,
-      "managers": "ELord11 & CarlaCote",
-      "summary": "Paperwork transaction / future considerations",
-      "winner": "CarlaCote",
-      "gradeA": "ELord11: D",
-      "gradeB": "CarlaCote: B",
-      "verdict": "Any trade involving ELord11 usually ends with him giving away value, while Carla quietly advanced toward a 157.9-point playoff detonation."
-    },
     {
       "week": 12,
       "managers": "ELord11 & owenriddell",
       "summary": "owenriddell received Mike Gesicki & Rhamondre Stevenson; ELord11 received Omarion Hampton",
       "winner": "owenriddell",
-      "gradeA": "ELord11: C-",
-      "gradeB": "owenriddell: B",
-      "verdict": "Owen picked up steady flex depth in Stevenson and Gesicki, while Hampton barely moved the needle for an ELord offense that just posted 74.62 points."
+      "gradeA": "ELord11: D",
+      "gradeB": "owenriddell: B+",
+      "verdict": "ELord11 feeds their trade addiction by acquiring a rookie running back while giving away serviceable depth. Classic ELord."
     },
     {
       "week": 12,
       "managers": "owenriddell & JewsInParis",
-      "summary": "JewsInParis received DeVonta Smith; owenriddell received Jordan Love & Jordyn Tyson",
+      "summary": "owenriddell received Jordan Love & Jordyn Tyson; JewsInParis received DeVonta Smith",
       "winner": "JewsInParis",
-      "gradeA": "owenriddell: D+",
-      "gradeB": "JewsInParis: A",
-      "verdict": "JewsInParis secured an elite postseason weapon in DeVonta Smith to fuel his 146-point playoff run, leaving Owen stranded with bench quarterback depth."
+      "gradeA": "owenriddell: C",
+      "gradeB": "JewsInParis: A-",
+      "verdict": "JewsInParis bags a reliable weekly stud in DeVonta Smith without having to surrender any more foundational pieces like Drake London."
     },
     {
       "week": 11,
       "managers": "ELord11 & Tylero0",
       "summary": "Tylero0 received Trey McBride; ELord11 received Jameson Williams & Tucker Kraft",
       "winner": "Tylero0",
-      "gradeA": "ELord11: F",
-      "gradeB": "Tylero0: A+",
-      "verdict": "Tylero0 snagged the overall TE1 in McBride to lock up the #1 scoring spot, while ELord literally cut Tucker Kraft three weeks later for Tommy Tremble."
+      "gradeA": "ELord11: C-",
+      "gradeB": "Tylero0: A",
+      "verdict": "Tylero0 secures an elite tight end in Trey McBride while ELord11 collects spare parts like baseball cards."
+    },
+    {
+      "week": 11,
+      "managers": "Shipoopiehole & JewsInParis",
+      "summary": "Shipoopiehole received Travis Kelce & Stefon Diggs; JewsInParis received Dalton Kincaid, Ladd McConkey & Jordyn Tyson",
+      "winner": "Shipoopiehole",
+      "gradeA": "Shipoopiehole: B+",
+      "gradeB": "JewsInParis: C+",
+      "verdict": "Shipoopiehole swings for the fences with veteran name recognition, while JewsInParis stocks up on young upside."
     }
   ],
-  "currentWeekMatchups": [
+  "currentWeekMatchups": [],
+  "lastWeekMatchups": [
     {
       "week": 15,
       "teamA": "PrayingGrantis",
@@ -170,60 +171,23 @@
     {
       "week": 15,
       "teamA": "Unanswered",
-      "scoreA": 107.96,
+      "scoreA": 132.76,
       "teamB": "JewsInParis",
-      "scoreB": 146.44
+      "scoreB": 155.4
     },
     {
       "week": 15,
       "teamA": "owenriddell",
-      "scoreA": 102.06,
+      "scoreA": 118.46,
       "teamB": "CerealStroke",
-      "scoreB": 115.62
+      "scoreB": 130.62
     },
     {
       "week": 15,
       "teamA": "Shipoopiehole",
-      "scoreA": 129.64,
+      "scoreA": 140.84,
       "teamB": "ELord11",
-      "scoreB": 74.62
-    }
-  ],
-  "lastWeekMatchups": [
-    {
-      "week": 14,
-      "teamA": "Shipoopiehole",
-      "scoreA": 133.84,
-      "teamB": "ELord11",
-      "scoreB": 150.94
-    },
-    {
-      "week": 14,
-      "teamA": "Unanswered",
-      "scoreA": 137.06,
-      "teamB": "CarlaCote",
-      "scoreB": 129.48
-    },
-    {
-      "week": 14,
-      "teamA": "Caaaam",
-      "scoreA": 129.88,
-      "teamB": "owenriddell",
-      "scoreB": 132.1
-    },
-    {
-      "week": 14,
-      "teamA": "JewsInParis",
-      "scoreA": 140.48,
-      "teamB": "CerealStroke",
-      "scoreB": 85.16
-    },
-    {
-      "week": 14,
-      "teamA": "Tylero0",
-      "scoreA": 160.24,
-      "teamB": "PrayingGrantis",
-      "scoreB": 135.54
+      "scoreB": 84.32
     }
   ],
   "recentTrades": [
@@ -447,6 +411,23 @@
     }
   ],
   "recentWaivers": [
+    {
+      "season": "2026",
+      "week": 15,
+      "type": "free_agent",
+      "managers": [
+        "Tylero0"
+      ],
+      "added": [
+        "Tylero0 received Romeo Doubs (WR - NE)"
+      ],
+      "dropped": [
+        "Tylero0 dropped Tre Tucker (WR - LV)"
+      ],
+      "faabBid": 0,
+      "timestamp": 1797894059683,
+      "date": "12/21/2026, 6:00:59 PM"
+    },
     {
       "season": "2026",
       "week": 15,
@@ -676,21 +657,6 @@
       "faabBid": 0,
       "timestamp": 1797118767248,
       "date": "12/12/2026, 6:39:27 PM"
-    },
-    {
-      "season": "2026",
-      "week": 14,
-      "type": "free_agent",
-      "managers": [
-        "Caaaam"
-      ],
-      "added": [],
-      "dropped": [
-        "Caaaam dropped Malachi Fields (WR - NYG)"
-      ],
-      "faabBid": 0,
-      "timestamp": 1796965349357,
-      "date": "12/11/2026, 12:02:29 AM"
     }
   ],
   "currentStandings": [
@@ -1346,6 +1312,23 @@
           "week": 15,
           "type": "free_agent",
           "managers": [
+            "Tylero0"
+          ],
+          "added": [
+            "Tylero0 received Romeo Doubs (WR - NE)"
+          ],
+          "dropped": [
+            "Tylero0 dropped Tre Tucker (WR - LV)"
+          ],
+          "faabBid": 0,
+          "timestamp": 1797894059683,
+          "date": "12/21/2026, 6:00:59 PM"
+        },
+        {
+          "season": "2026",
+          "week": 15,
+          "type": "free_agent",
+          "managers": [
             "CerealStroke"
           ],
           "added": [
@@ -1813,21 +1796,6 @@
           ],
           "dropped": [],
           "faabBid": 10,
-          "timestamp": 1796803633872,
-          "date": "12/9/2026, 3:07:13 AM"
-        },
-        {
-          "season": "2026",
-          "week": 13,
-          "type": "waiver",
-          "managers": [
-            "Shipoopiehole"
-          ],
-          "added": [
-            "Shipoopiehole received Cam Ward (QB - TEN)"
-          ],
-          "dropped": [],
-          "faabBid": 6,
           "timestamp": 1796803633872,
           "date": "12/9/2026, 3:07:13 AM"
         }
